@@ -1,0 +1,1 @@
+<label {{ $attributes->merge(["class" => "block text-sm/6 font-medium  mb-2 text-white-800 text-xl"]) }}>{{ $slot }}</label>
